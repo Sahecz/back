@@ -1,0 +1,33 @@
+{
+  "name": "crm-aboga",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/app.ts",
+    "build": "bun build src/app.ts --outdir ./dist --target bun",
+    "start": "bun run dist/app.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "^0.31.0",
+    "hono": "^4.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "postgres": "^3.4.4",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/bcryptjs": "^3.0.0",
+    "@types/bun": "^1.1.0",
+    "@types/jsonwebtoken": "^9.0.6",
+    "drizzle-kit": "^0.22.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
